@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RATED 18 | Unruly Streetwear</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            black: '#0a0a0a',
+                            dark: '#121212',
+                            red: '#ff0033',
+                            gray: '#1a1a1a',
+                            lightgray: '#2a2a2a',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Impact', 'Arial Black', 'sans-serif'],
+                        body: ['Inter', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap" rel="stylesheet">
+</head>
+<body class="bg-brand-black text-white font-body antialiased selection:bg-brand-red selection:text-white">
+
+    <!-- Announcement Bar -->
+    <div class="bg-brand-red text-black text-center text-xs font-black tracking-widest py-2 px-4 uppercase">
+        Free Worldwide Shipping On Orders Over $100 // Drop 01 Live Now
+    </div>
+
+    <!-- Header / Navigation -->
+    <header class="sticky top-0 z-50 bg-brand-black/90 backdrop-blur-md border-b border-brand-lightgray">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <!-- Mobile Menu Icon -->
+            <button class="md:hidden text-white hover:text-brand-red focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+            </button>
+
+            <!-- Brand Logo -->
+            <a href="#" class="font-sans text-3xl sm:text-4xl tracking-tighter uppercase italic text-white hover:text-brand-red transition-colors">
+                RATED <span class="text-brand-red">18</span>
+            </a>
+
+            <!-- Desktop Nav -->
+            <nav class="hidden md:flex space-x-8 font-bold text-sm tracking-wider uppercase">
+                <a href="#shop" class="hover:text-brand-red transition-colors">New Arrivals</a>
+                <a href="#shop" class="hover:text-brand-red transition-colors">Shop All</a>
+                <a href="#categories" class="hover:text-brand-red transition-colors">Drop 01</a>
+                <a href="#about" class="hover:text-brand-red transition-colors">Manifesto</a>
+            </nav>
+
+            <!-- Action Icons -->
+            <div class="flex items-center space-x-5">
+                <a href="#" class="hover:text-brand-red transition-colors" aria-label="Search">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+                </a>
+                <a href="#" class="hover:text-brand-red transition-colors" aria-label="Account">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path></svg>
+                </a>
+                <a href="#" class="hover:text-brand-red transition-colors relative" aria-label="Cart">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path></svg>
+                    <span class="absolute -top-2 -right-2 bg-brand-red text-white text-[10px] font-black rounded-full h-4 w-4 flex items-center justify-center">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative h-[85vh] flex items-center justify-center overflow-hidden bg-brand-gray">
+        <!-- Background Image Overlay -->
+        <div class="absolute inset-0 z-0 opacity-40 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=1920&q=80');"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-brand-black via-transparent to-brand-black/60 z-0"></div>
+
+        <!-- Hero Content -->
+        <div class="relative z-10 text-center px-4 max-w-4xl mx-auto">
+            <span class="inline-block bg-brand-red text-white font-black text-xs uppercase px-3 py-1 mb-4 tracking-widest">Explicit Streetwear</span>
+            <h1 class="font-sans text-5xl sm:text-7xl md:text-8xl tracking-tight uppercase italic mb-4 leading-none">
+                NO ADULTS ALLOWED.<br><span class="text-brand-red">UNRULY STREETWEAR.</span>
+            </h1>
+            <p class="text-gray-300 text-sm sm:text-lg max-w-xl mx-auto mb-8 font-medium">
+                Limited drops designed for the bold. Express yourself without permission.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#shop" class="bg-brand-red hover:bg-red-700 text-white font-black px-8 py-4 uppercase text-sm tracking-widest transition-all transform hover:-translate-y-0.5">
+                    Shop The Latest Drop
+                </a>
+                <a href="#categories" class="border-2 border-white hover:border-brand-red hover:text-brand-red text-white font-black px-8 py-4 uppercase text-sm tracking-widest transition-all">
+                    Explore Categories
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Category Grid -->
+    <section id="categories" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+        <h2 class="font-sans text-3xl sm:text-4xl uppercase italic mb-8 tracking-wider">
+            CATEGORIES // <span class="text-brand-red">DROP 01</span>
+        </h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- Hoodies -->
+            <div class="relative group h-96 bg-brand-gray overflow-hidden border border-brand-lightgray">
+                <img src="https://images.unsplash.com/photo-1556905055-8f358a7a47b2?auto=format&fit=crop&w=600&q=80" alt="Hoodies" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500 opacity-70 group-hover:opacity-90">
+                <div class="absolute inset-0 bg-gradient-to-t from-brand-black via-transparent to-transparent"></div>
+                <div class="absolute bottom-6 left-6 right-6">
+                    <h3 class="font-sans text-2xl uppercase mb-1">Hoodies & Sweats</h3>
+                    <p class="text-xs text-gray-400 mb-3">Heavyweight fleece, distressed textures</p>
+                    <a href="#shop" class="inline-block text-xs font-black uppercase text-brand-red hover:underline">Shop Heavyweight &rarr;</a>
+                </div>
+            </div>
+            <!-- Graphic Tees -->
+            <div class="relative group h-96 bg-brand-gray overflow-hidden border border-brand-lightgray">
+                <img src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=600&q=80" alt="Graphic Tees" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500 opacity-70 group-hover:opacity-90">
+                <div class="absolute inset-0 bg-gradient-to-t from-brand-black via-transparent to-transparent"></div>
+                <div class="absolute bottom-6 left-6 right-6">
+                    <h3 class="font-sans text-2xl uppercase mb-1">Graphic Tees</h3>
+                    <p class="text-xs text-gray-400 mb-3">Raw screenprints, bold graphics</p>
+                    <a href="#shop" class="inline-block text-xs font-black uppercase text-brand-red hover:underline">Shop Tees &rarr;</a>
+                </div>
+            </div>
+            <!-- Bottoms -->
+            <div class="relative group h-96 bg-brand-gray overflow-hidden border border-brand-lightgray">
+                <img src="https://images.unsplash.com/photo-1517445312882-bc9910d016b7?auto=format&fit=crop&w=600&q=80" alt="Cargos" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500 opacity-70 group-hover:opacity-90">
+                <div class="absolute inset-0 bg-gradient-to-t from-brand-black via-transparent to-transparent"></div>
+                <div class="absolute bottom-6 left-6 right-6">
+                    <h3 class="font-sans text-2xl uppercase mb-1">Bottoms & Cargos</h3>
+                    <p class="text-xs text-gray-400 mb-3">Tactical pockets, relaxed baggy cuts</p>
+                    <a href="#shop" class="inline-block text-xs font-black uppercase text-brand-red hover:underline">Shop Bottoms &rarr;</a>
+                </div>
+            </div>
+            <!-- Accessories -->
+            <div class="relative group h-96 bg-brand-gray overflow-hidden border border-brand-lightgray">
+                <img src="https://images.unsplash.com/photo-1576871337632-b9aef4c17ab9?auto=format&fit=crop&w=600&q=80" alt="Accessories" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500 opacity-70 group-hover:opacity-90">
+                <div class="absolute inset-0 bg-gradient-to-t from-brand-black via-transparent to-transparent"></div>
+                <div class="absolute bottom-6 left-6 right-6">
+                    <h3 class="font-sans text-2xl uppercase mb-1">Accessories</h3>
+                    <p class="text-xs text-gray-400 mb-3">Beanies, trucker hats, chains</p>
+                    <a href="#shop" class="inline-block text-xs font-black uppercase text-brand-red hover:underline">Shop Accessories &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Showcase Grid -->
+    <section id="shop" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <div class="flex justify-between items-end mb-8">
+            <div>
+                <h2 class="font-sans text-3xl sm:text-4xl uppercase italic tracking-wider">
+                    NEW DROPS // <span class="text-brand-red">LIMITED QUANTITIES</span>
+                </h2>
+            </div>
+            <a href="#" class="hidden sm:block text-xs font-black uppercase text-brand-red hover:underline tracking-widest">View All Items &rarr;</a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- Product 1 -->
+            <div class="bg-brand-gray border border-brand-lightgray group">
+                <div class="relative overflow-hidden aspect-square">
+                    <span class="absolute top-3 left-3 z-10 bg-brand-red text-white font-black text-[10px] uppercase px-2 py-1">Limited Stock</span>
+                    <img src="https://images.unsplash.com/photo-1556905055-8f358a7a47b2?auto=format&fit=crop&w=500&q=80" alt="Product 1" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                </div>
+                <div class="p-4">
+                    <h3 class="font-bold text-sm uppercase mb-1 group-hover:text-brand-red transition-colors">RATED 18 Oversized Graphic Hoodie</h3>
+                    <p class="text-gray-400 font-black text-sm">$85.00</p>
+                    <button class="w-full mt-4 bg-white hover:bg-brand-red text-black hover:text-white font-black text-xs uppercase py-2.5 transition-colors">Add To Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="bg-brand-gray border border-brand-lightgray group">
+                <div class="relative overflow-hidden aspect-square">
+                    <span class="absolute top-3 left-3 z-10 bg-white text-black font-black text-[10px] uppercase px-2 py-1">Bestseller</span>
+                    <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=500&q=80" alt="Product 2" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                </div>
+                <div class="p-4">
+                    <h3 class="font-bold text-sm uppercase mb-1 group-hover:text-brand-red transition-colors">Unruly Acid-Wash Heavyweight Tee</h3>
+                    <p class="text-gray-400 font-black text-sm">$45.00</p>
+                    <button class="w-full mt-4 bg-white hover:bg-brand-red text-black hover:text-white font-black text-xs uppercase py-2.5 transition-colors">Add To Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="bg-brand-gray border border-brand-lightgray group">
+                <div class="relative overflow-hidden aspect-square">
+                    <img src="https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=500&q=80" alt="Product 3" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                </div>
+                <div class="p-4">
+                    <h3 class="font-bold text-sm uppercase mb-1 group-hover:text-brand-red transition-colors">Tactical Cargo Pants (Black)</h3>
+                    <p class="text-gray-400 font-black text-sm">$110.00</p>
+                    <button class="w-full mt-4 bg-white hover:bg-brand-red text-black hover:text-white font-black text-xs uppercase py-2.5 transition-colors">Add To Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="bg-brand-gray border border-brand-lightgray group">
+                <div class="relative overflow-hidden aspect-square">
+                    <span class="absolute top-3 left-3 z-10 bg-brand-red text-white font-black text-[10px] uppercase px-2 py-1">Almost Gone</span>
+                    <img src="https://images.unsplash.com/photo-1576871337632-b9aef4c17ab9?auto=format&fit=crop&w=500&q=80" alt="Product 4" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                </div>
+                <div class="p-4">
+                    <h3 class="font-bold text-sm uppercase mb-1 group-hover:text-brand-red transition-colors">Distressed Logo Beanie</h3>
+                    <p class="text-gray-400 font-black text-sm">$30.00</p>
+                    <button class="w-full mt-4 bg-white hover:bg-brand-red text-black hover:text-white font-black text-xs uppercase py-2.5 transition-colors">Add To Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Manifesto / Statement Banner -->
+    <section id="about" class="bg-brand-dark border-y border-brand-lightgray py-20 my-12">
+        <div class="max-w-4xl mx-auto text-center px-4">
+            <span class="text-brand-red font-sans text-xl uppercase tracking-widest block mb-2">// OUR MANIFESTO</span>
+            <blockquote class="font-sans text-2xl sm:text-4xl uppercase italic leading-snug tracking-tight">
+                "RATED 18 ISN'T JUST CLOTHING—IT'S A STATEMENT. BORN IN THE STREETS, CRAFTED FOR THOSE WHO BREAK RULES AND DEFINE THEIR OWN LANE."
+            </blockquote>
+            <p class="text-gray-400 text-xs sm:text-sm mt-6 max-w-lg mx-auto uppercase tracking-widest font-semibold">
+                Quality garments built to last. Styled to dominate.
+            </p>
+        </div>
+    </section>
+
+    <!-- Email Capture / Footer -->
+    <footer class="bg-brand-black border-t border-brand-lightgray pt-16 pb-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 mb-16">
+                <!-- Newsletter Signup -->
+                <div>
+                    <h3 class="font-sans text-3xl uppercase italic mb-2">JOIN THE <span class="text-brand-red">UNDERGROUND</span></h3>
+                    <p class="text-gray-400 text-sm mb-6">Get early access to limited drops, exclusive discount codes, and secret restocks.</p>
+                    <form class="flex flex-col sm:flex-row gap-2 max-w-md">
+                        <input type="email" placeholder="ENTER YOUR EMAIL ADDRESS" class="bg-brand-gray border border-brand-lightgray px-4 py-3 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-brand-red flex-grow uppercase">
+                        <button type="submit" class="bg-brand-red hover:bg-red-700 text-white font-black text-xs uppercase px-8 py-3 transition-colors">JOIN</button>
+                    </form>
+                </div>
+
+                <!-- Footer Navigation -->
+                <div class="grid grid-cols-2 gap-8 font-semibold text-sm">
+                    <div>
+                        <h4 class="text-brand-red font-sans text-lg uppercase mb-4">Customer Care</h4>
+                        <ul class="space-y-2 text-gray-400 uppercase text-xs">
+                            <li><a href="#" class="hover:text-white transition-colors">Shipping & Returns</a></li>
+                            <li><a href="#" class="hover:text-white transition-colors">Size Guide</a></li>
+                            <li><a href="#" class="hover:text-white transition-colors">Terms of Service</a></li>
+                            <li><a href="#" class="hover:text-white transition-colors">Contact Us</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-brand-red font-sans text-lg uppercase mb-4">Connect</h4>
+                        <ul class="space-y-2 text-gray-400 uppercase text-xs">
+                            <li><a href="#" class="hover:text-white transition-colors">Instagram</a></li>
+                            <li><a href="#" class="hover:text-white transition-colors">TikTok</a></li>
+                            <li><a href="#" class="hover:text-white transition-colors">Twitter / X</a></li>
+                            <li><a href="#" class="hover:text-white transition-colors">Discord</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Copyright -->
+            <div class="border-t border-brand-lightgray pt-8 flex flex-col sm:flex-row justify-between items-center text-xs text-gray-500">
+                <p>&copy; 2026 RATED 18 STREETWEAR. ALL RIGHTS RESERVED.</p>
+                <p class="mt-2 sm:mt-0 font-mono">DESIGNED FOR UNRULY INDIVIDUALS</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
